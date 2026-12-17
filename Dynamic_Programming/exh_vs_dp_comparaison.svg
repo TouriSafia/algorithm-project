@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="540" style="background:#ffffff;font-family:Arial,Helvetica,sans-serif">
+<text x="490.0" y="38" text-anchor="middle" font-size="18" font-weight="bold" fill="#111111">Exhaustive Search vs Dynamic Programming Execution Time</text>
+<line x1="115" y1="445.0" x2="935" y2="445.0" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="103" y="449.0" text-anchor="end" font-size="11" fill="#333333">0.001</text>
+<line x1="115" y1="398.1" x2="935" y2="398.1" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="103" y="402.1" text-anchor="end" font-size="11" fill="#333333">0.01</text>
+<line x1="115" y1="351.2" x2="935" y2="351.2" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="103" y="355.2" text-anchor="end" font-size="11" fill="#333333">0.1</text>
+<line x1="115" y1="304.4" x2="935" y2="304.4" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="103" y="308.4" text-anchor="end" font-size="11" fill="#333333">1</text>
+<line x1="115" y1="257.5" x2="935" y2="257.5" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="103" y="261.5" text-anchor="end" font-size="11" fill="#333333">10</text>
+<line x1="115" y1="210.6" x2="935" y2="210.6" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="103" y="214.6" text-anchor="end" font-size="11" fill="#333333">100</text>
+<line x1="115" y1="163.8" x2="935" y2="163.8" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="103" y="167.8" text-anchor="end" font-size="11" fill="#333333">1,000</text>
+<line x1="115" y1="116.9" x2="935" y2="116.9" stroke="#e0e0e0" stroke-dasharray="4,4"/>
+<text x="103" y="120.9" text-anchor="end" font-size="11" fill="#333333">10,000</text>
+<line x1="115" y1="94.5" x2="935" y2="94.5" stroke="#ff1744" stroke-dasharray="6,4"/>
+<text x="103" y="98.5" text-anchor="end" font-size="11" fill="#333333">30,000 (TIMEOUT)</text>
+<line x1="115.0" y1="70" x2="115.0" y2="445" stroke="#eeeeee" stroke-dasharray="4,4"/>
+<text x="115.0" y="467" text-anchor="start" font-size="12" font-weight="bold" fill="#222222">10 (knapsack_n0010)</text>
+<line x1="525.0" y1="70" x2="525.0" y2="445" stroke="#eeeeee" stroke-dasharray="4,4"/>
+<text x="525.0" y="467" text-anchor="middle" font-size="12" font-weight="bold" fill="#222222">20 (knapsack_n0020)</text>
+<line x1="935.0" y1="70" x2="935.0" y2="445" stroke="#eeeeee" stroke-dasharray="4,4"/>
+<text x="935.0" y="467" text-anchor="end" font-size="12" font-weight="bold" fill="#222222">30 (knapsack_n0030)</text>
+<line x1="115" y1="70" x2="115" y2="445" stroke="#222222" stroke-width="1.5"/>
+<line x1="115" y1="445" x2="935" y2="445" stroke="#222222" stroke-width="1.5"/>
+<text x="525.0" y="522" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111">n (nbr_items)</text>
+<text x="28" y="257.5" text-anchor="middle" font-size="14" font-weight="bold" fill="#111111" transform="rotate(-90 28 257.5)">Average Execution Time (ms)</text>
+<polyline fill="none" stroke="#7c4dff" stroke-width="3" points="115.0,327.6 525.0,186.5 935.0,99.1"/>
+<polygon points="115.0,321.1 121.5,327.6 115.0,334.1 108.5,327.6" fill="#7c4dff"/>
+<polygon points="525.0,180.0 531.5,186.5 525.0,193.0 518.5,186.5" fill="#7c4dff"/>
+<polygon points="935.0,92.6 941.5,99.1 935.0,105.6 928.5,99.1" fill="#7c4dff"/>
+<polyline fill="none" stroke="#00bfa5" stroke-width="3" points="115.0,286.7 525.0,148.1 935.0,99.0"/>
+<circle cx="115.0" cy="286.7" r="5.5" fill="#00bfa5"/>
+<circle cx="525.0" cy="148.1" r="5.5" fill="#00bfa5"/>
+<circle cx="935.0" cy="99.0" r="5.5" fill="#00bfa5"/>
+<polyline fill="none" stroke="#ff6d00" stroke-width="3" points="115.0,309.5 525.0,160.3 935.0,94.5"/>
+<polygon points="115.0,303.0 121.5,315.0 108.5,315.0" fill="#ff6d00"/>
+<polygon points="525.0,153.8 531.5,165.8 518.5,165.8" fill="#ff6d00"/>
+<polygon points="935.0,88.0 941.5,100.0 928.5,100.0" fill="#ff6d00"/>
+<polyline fill="none" stroke="#007bff" stroke-width="3" points="115.0,409.9 525.0,345.8 935.0,318.5"/>
+<circle cx="115.0" cy="409.9" r="5.5" fill="#007bff"/>
+<circle cx="525.0" cy="345.8" r="5.5" fill="#007bff"/>
+<circle cx="935.0" cy="318.5" r="5.5" fill="#007bff"/>
+<polyline fill="none" stroke="#ff1744" stroke-width="3" points="115.0,394.2 525.0,368.6 935.0,352.9"/>
+<rect x="110.0" y="389.2" width="10" height="10" fill="#ff1744"/>
+<rect x="520.0" y="363.6" width="10" height="10" fill="#ff1744"/>
+<rect x="930.0" y="347.9" width="10" height="10" fill="#ff1744"/>
+<rect x="580" y="188" width="345" height="124" fill="#ffffff" stroke="#cccccc" rx="5"/>
+<line x1="592" y1="208" x2="622" y2="208" stroke="#7c4dff" stroke-width="3"/>
+<circle cx="607" cy="208" r="4.5" fill="#7c4dff"/>
+<text x="630" y="212" font-size="12" fill="#111111">Recursive DFS (Exhaustive Search)</text>
+<line x1="592" y1="230" x2="622" y2="230" stroke="#00bfa5" stroke-width="3"/>
+<circle cx="607" cy="230" r="4.5" fill="#00bfa5"/>
+<text x="630" y="234" font-size="12" fill="#111111">Iterative DFS (Exhaustive Search)</text>
+<line x1="592" y1="252" x2="622" y2="252" stroke="#ff6d00" stroke-width="3"/>
+<circle cx="607" cy="252" r="4.5" fill="#ff6d00"/>
+<text x="630" y="256" font-size="12" fill="#111111">Breadth-First Search (BFS)</text>
+<line x1="592" y1="274" x2="622" y2="274" stroke="#007bff" stroke-width="3"/>
+<circle cx="607" cy="274" r="4.5" fill="#007bff"/>
+<text x="630" y="278" font-size="12" fill="#111111">Recursive DP (Top-Down Memoization)</text>
+<line x1="592" y1="296" x2="622" y2="296" stroke="#ff1744" stroke-width="3"/>
+<circle cx="607" cy="296" r="4.5" fill="#ff1744"/>
+<text x="630" y="300" font-size="12" fill="#111111">Iterative DP (Bottom-Up Tabulation)</text>
+</svg>
