@@ -11,8 +11,7 @@ Since items can be divided, each strategy may take a fraction of an item when ne
 
 ## Project Contents
 - `source/` – C++ implementations of the three strategies.
-- `analysis/` – Python scripts used to analyze the results.
-- `graphs/` – Generated graphs and visualizations.
+- `graphs/` – Generated graphs and visualizations and the Python scripts used to analyze the results.
 - `results/` – Summary experimental results.
 
 ## Experimental Evaluation
