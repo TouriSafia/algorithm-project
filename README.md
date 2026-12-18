@@ -12,11 +12,11 @@ The objective is to study the operating principles, time and space complexities,
 
 The project was completed collaboratively by four students, with each member responsible for an independent algorithmic approach.
 
-| Student          | Contribution |
-| Selma Hamidi     | Depth-First Search (DFS) – both algorithms |
-| Asma Djeffale    | Breadth-First Search (BFS) |
-| Kabir Nouha      | Dynamic Programming – both algorithms |
-| Touri Safia      | Greedy Algorithms – three strategies for Fractional Knapsack |
+| **Student**   | Contribution |
+| **Selma Hamidi**     | Depth-First Search (DFS) – both algorithms |
+| **Asma Djeffale**    | Breadth-First Search (BFS) |
+| **Kabir Nouha**      | Dynamic Programming – both algorithms |
+| **Touri Safia**      | Greedy Algorithms – three strategies for Fractional Knapsack |
 
 Each student developed and documented their assigned contribution independently.
 
@@ -43,7 +43,7 @@ Python scripts were used for data analysis and visualization.
 
 ## 5. Datasets
 
-The experimental datasets are used to evaluate algorithm performance under different input conditions.
+The experimental datasets are used to evaluate algorithm performance under different input conditions the input files that were provided are in the following likn: https://drive.google.com/drive/folders/1FBNWVLjmA7-1JHp2CiFUxTQ78vqDFvrX?usp=drive_link
 
 Due to their large size, some detailed experimental results are stored externally rather than directly in this repository. Their access links and instructions are provided in the relevant contribution branches.
 
