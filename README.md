@@ -12,11 +12,11 @@ The objective is to study the operating principles, time and space complexities,
 
 The project was completed collaboratively by four students, with each member responsible for an independent algorithmic approach.
 
-| **Student**   | Contribution |
-| **Selma Hamidi**     | Depth-First Search (DFS) – both algorithms |
-| **Asma Djeffale**    | Breadth-First Search (BFS) |
-| **Kabir Nouha**      | Dynamic Programming – both algorithms |
-| **Touri Safia**      | Greedy Algorithms – three strategies for Fractional Knapsack |
+
+ **Selma Hamidi** : Depth-First Search (DFS) – both algorithms 
+ **Asma Djeffale** : Breadth-First Search (BFS) 
+ **Kabir Nouha**   : Dynamic Programming – both algorithms 
+ **Touri Safia**    : Greedy Algorithms – three strategies for Fractional Knapsack
 
 Each student developed and documented their assigned contribution independently.
 
